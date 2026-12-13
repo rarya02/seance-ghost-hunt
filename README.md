@@ -319,7 +319,7 @@ Seance/
 
 ## Demo video
 
-Demo video: (link to be added)
+Demo video: [Link](https://youtu.be/q2U0RJD30Ss?si=YZ3_3J9-RKYpSMIm)
 
 ## Team
 
